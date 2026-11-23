@@ -1,0 +1,15 @@
+// cl-m3-nav-drawer-stage-385
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+model M3NavDrawerSpec:
+    title: string
+    item_count: int
+    active_index: int
+    drawer_width: int
+
+fn create_m3_drawer_385(title: string, active_idx: int) -> M3NavDrawerSpec:
+    return M3NavDrawerSpec(title, 5, active_idx, 325)
+
+fn m3_drawer_is_active_385(item_idx: int, active_idx: int) -> bool:
+    return item_idx == active_idx

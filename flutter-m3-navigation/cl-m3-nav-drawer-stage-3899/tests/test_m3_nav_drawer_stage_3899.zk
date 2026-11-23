@@ -1,0 +1,13 @@
+// cl-m3-nav-drawer-stage-3899: Test Suite
+import "../m3n_3899.zk"
+
+fn test_run():
+    let drawer = create_m3_drawer_3899("Dashboard", 1)
+    if drawer.drawer_width != 319: sys_exit(1)
+    if drawer.item_count != 9: sys_exit(1)
+    if not m3_drawer_is_active_3899(1, drawer.active_index): sys_exit(1)
+    if m3_drawer_is_active_3899(0, drawer.active_index): sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-m3-nav-drawer-stage-3899!")
